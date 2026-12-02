@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>2.3.4.RELEASE</version>
+		<relativePath/>
+	</parent>
+	<groupId>guru.learningjournal.spring.kafka.examples</groupId>
+	<artifactId>confluent-kafka-with-spring-boot</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+	<name>Confluent Kafka with Spring Boot</name>
+
+	<properties>
+		<java.version>11</java.version>
+		<lombok.version>1.18.36</lombok.version>
+	</properties>
+
+	<modules>
+		<module>01-HelloProducer</module>
+		<module>02-HelloConsumer</module>
+		<module>03-JsonProducer</module>
+		<module>04-JsonConsumer</module>
+		<module>05-AvroProducer</module>
+		<module>06-AvroConsumer</module>
+		<module>07-ProducerListener</module>
+		<module>08-ProducerTemplate</module>
+		<module>09-RoutingTemplate</module>
+		<module>10-KafkaSyncRequest</module>
+		<module>11-KafkaSyncReply</module>
+	</modules>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.13.0</version>
+				<configuration>
+					<release>${java.version}</release>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+							<version>${lombok.version}</version>
+						</path>
+					</annotationProcessorPaths>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>
